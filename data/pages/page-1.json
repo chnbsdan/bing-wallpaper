@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-05",
+      "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-04",
       "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-10-23",
-      "copyright": "皇家葡萄牙语阅览室，里约热内卢，巴西 (© Antonio Salaverry/Shutterstock)",
-      "jpg": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2130,
+  "total": 2131,
   "totalPages": 51,
   "hasMore": true
 }
