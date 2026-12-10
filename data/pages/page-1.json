@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-09",
+      "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
+      "jpg": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-08",
       "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.AveburyStones_ZH-CN9127100951_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.AveburyStones_ZH-CN9127100951_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.AveburyStones_ZH-CN9127100951_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-10-27",
-      "copyright": "库涅季采山城堡，波希米亚，捷克 (© Marek Saroch/Alamy)",
-      "jpg": "https://cn.bing.com/th?id=OHR.KuneticeCastle_ZH-CN8895858920_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.KuneticeCastle_ZH-CN8895858920_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.KuneticeCastle_ZH-CN8895858920_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2134,
+  "total": 2135,
   "totalPages": 51,
   "hasMore": true
 }
