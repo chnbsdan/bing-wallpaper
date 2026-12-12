@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-11",
+      "copyright": "一品红植株 (© egiadone/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-10",
       "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-10-29",
-      "copyright": "沙丘鹤，博斯克德尔阿帕奇国家野生动物保护区，新墨西哥州，美国 (© Terry St.Louis/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.AutumnCranes_ZH-CN5772055404_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.AutumnCranes_ZH-CN5772055404_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.AutumnCranes_ZH-CN5772055404_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2136,
+  "total": 2137,
   "totalPages": 51,
   "hasMore": true
 }
