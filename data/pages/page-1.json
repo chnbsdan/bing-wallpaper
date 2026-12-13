@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-12",
+      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-11",
       "copyright": "一品红植株 (© egiadone/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.SchwarzwaldAutumn_ZH-CN6323627599_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.SchwarzwaldAutumn_ZH-CN6323627599_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.SchwarzwaldAutumn_ZH-CN6323627599_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-10-30",
-      "copyright": "圣巴尔多禄茂教堂，法兰克福，德国 (© AlxeyPnferov/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2137,
+  "total": 2138,
   "totalPages": 51,
   "hasMore": true
 }
