@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-15",
+      "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+      "jpg": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-14",
       "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-11-02",
-      "copyright": "布莱埃斯湖，法内斯-塞内斯-布莱埃斯湖自然公园，多洛米蒂山脉，意大利 (© leonid_tit/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.AlpineBraies_ZH-CN7307997866_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.AlpineBraies_ZH-CN7307997866_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.AlpineBraies_ZH-CN7307997866_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2140,
+  "total": 2141,
   "totalPages": 51,
   "hasMore": true
 }
