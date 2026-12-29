@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-28",
+      "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-27",
       "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
       "jpg": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-11-15",
-      "copyright": "美国新墨西哥州吉拉悬崖民居国家纪念地 (© Chiara Salvadori/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2153,
+  "total": 2154,
   "totalPages": 52,
   "hasMore": true
 }
