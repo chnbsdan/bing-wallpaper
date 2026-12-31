@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-31",
+      "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
+      "jpg": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-30",
       "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-11-18",
-      "copyright": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学 (© Todamo/Shutterstock)",
-      "jpg": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2156,
+  "total": 2157,
   "totalPages": 52,
   "hasMore": true
 }
