@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2027-01-01",
+      "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&w=800&h=450"
+    },
+    {
       "date": "2026-12-31",
       "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
       "jpg": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1920x1080.jpg&w=800&h=450"
-    },
-    {
-      "date": "2026-11-19",
-      "copyright": "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛 (© Espen Bergersen/Minden Pictures)",
-      "jpg": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_1920x1080.jpg&w=800&h=450"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2157,
+  "total": 2158,
   "totalPages": 52,
   "hasMore": true
 }
